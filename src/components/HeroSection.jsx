@@ -8,9 +8,9 @@ export const HeroSection = () => {
     >
       <div className="container max-w-4xl mx-auto text-center z-10">
         <div className="space-y-6">
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
             <span className="opacity-0 animate-fade-in">Hi, I'm</span>{" "}
-            <span className="text-primary opacity-0 animate-fade-in-delay-1">
+            <span className="text-primary opacity-0 animate-fade-in-delay-1 block sm:inline whitespace-nowrap">
               <Typewriter
                 words={['Arpita Prasad']}
                 loop={true}
@@ -23,7 +23,7 @@ export const HeroSection = () => {
             </span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
             I'm a Data Science enthusiast fueled by curiosity and a passion for real-world impact.
             With strong Python skills and practical ML experience, I craft intelligent solutions that transform raw data into powerful, actionable insights.
           </p>
