@@ -19,7 +19,7 @@ export const Home = () => {
             {/* Navbar */}
             <Navbar />
             {/* Main Content */}
-            <main>
+            <main className="relative z-10">
                 <HeroSection />
                 <AboutSection />
                 <SkillsSection />
@@ -28,7 +28,9 @@ export const Home = () => {
                 <ContactSection />
             </main>
             {/* Footer */}
-            <Footer />
+            <div className="relative z-10">
+                <Footer />
+            </div>
         </div>
     );
 };
